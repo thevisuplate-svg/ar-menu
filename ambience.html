@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Leela — Ambience</title>
+
+  <!-- 🧠 Apply saved theme instantly before CSS loads -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Theme Toggle -->
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+    <i class="fas fa-moon"></i>
+  </button>
+
+  <!-- Header -->
+  <header class="header" id="mainHeader">
+    <div class="container">
+      <div class="header-content">
+        <!-- Brand (Clickable Logo + Text) -->
+        <div class="brand">
+          <a href="index.html" class="brand-link">
+            <div class="logo">L</div>
+            <div class="brand-text">
+              <h1>The Leela</h1>
+              <p>Premium Dining</p>
+            </div>
+          </a>
+        </div>
+
+
+        <!-- Navigation -->
+        <nav class="desktop-nav">
+          <div class="nav-group">
+            <a href="index.html" class="nav-btn">Menu</a>
+            <a href="specials.html" class="nav-btn">Specials</a>
+            <a href="ambience.html" class="nav-btn active">Ambience</a>
+            <a href="story.html" class="nav-btn">Our Story</a>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Ambience Section -->
+  <main class="section active">
+    <div class="container">
+      <h2 class="section-title">Experience The Leela Ambience</h2>
+      <p class="section-subtitle">
+        Step into a luxurious atmosphere designed to delight all your senses.
+      </p>
+
+      <div class="ambience-gallery">
+        <div class="ambience-card">
+          <img src="assets/images/ambience1.jpg" alt="Restaurant Interior">
+          <p>Elegant dining spaces with warm lighting</p>
+        </div>
+
+        <div class="ambience-card">
+          <img src="assets/images/ambience2.jpg" alt="Private Dining">
+          <p>Private lounges for intimate gatherings</p>
+        </div>
+
+        <div class="ambience-card">
+          <img src="assets/images/ambience3.jpg" alt="Outdoor Seating">
+          <p>Outdoor garden seating under the stars</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-content">
+      <a href="index.html" class="nav-item">
+        <i class="fas fa-utensils"></i><span>Menu</span>
+      </a>
+      <a href="specials.html" class="nav-item">
+        <i class="fas fa-star"></i><span>Specials</span>
+      </a>
+      <a href="ambience.html" class="nav-item active">
+        <i class="fas fa-camera"></i><span>Ambience</span>
+      </a>
+      <a href="story.html" class="nav-item">
+        <i class="fas fa-book"></i><span>Our Story</span>
+      </a>
+    </div>
+  </nav>
+
+
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2024 The Leela. All rights reserved.</p>
+        <a href="https://wa.me/918377861214" target="_blank" class="visuplate">Visuplate by G&amp;H</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

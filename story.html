@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Leela — Our Story</title>
+
+  <!-- 🧠 Apply saved theme instantly before CSS loads -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Theme Toggle -->
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+    <i class="fas fa-moon"></i>
+  </button>
+
+  <!-- Header -->
+  <header class="header" id="mainHeader">
+    <div class="container">
+      <div class="header-content">
+        <!-- Brand (Clickable Logo + Text) -->
+        <div class="brand">
+          <a href="index.html" class="brand-link">
+            <div class="logo">L</div>
+            <div class="brand-text">
+              <h1>The Leela</h1>
+              <p>Premium Dining</p>
+            </div>
+          </a>
+        </div>
+
+
+        <!-- Navigation -->
+        <nav class="desktop-nav">
+          <div class="nav-group">
+            <a href="index.html" class="nav-btn">Menu</a>
+            <a href="specials.html" class="nav-btn">Specials</a>
+            <a href="ambience.html" class="nav-btn">Ambience</a>
+            <a href="story.html" class="nav-btn active">Our Story</a>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Story Section -->
+  <main class="section active">
+    <div class="container story-content">
+      <h2 class="section-title">Our Story</h2>
+      <p>
+        Founded in 1986, <strong>The Leela</strong> was built on the vision of bringing world-class hospitality and
+        culinary artistry to India.
+        Each restaurant reflects our passion for craftsmanship, attention to detail, and a commitment to providing
+        exceptional dining experiences.
+      </p>
+
+      <p>
+        Over the years, The Leela has evolved into a symbol of luxury dining, blending traditional flavors with modern
+        innovation.
+        Our chefs curate every dish with the finest ingredients, while our ambience creates the perfect backdrop for
+        memorable moments.
+      </p>
+
+      <blockquote>
+        “At The Leela, dining is not just a meal — it’s an experience crafted with love, luxury, and legacy.”
+      </blockquote>
+
+      <img src="assets/images/story-banner.jpg" alt="The Leela Heritage" class="story-image">
+    </div>
+  </main>
+
+
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-content">
+      <a href="index.html" class="nav-item">
+        <i class="fas fa-utensils"></i><span>Menu</span>
+      </a>
+      <a href="specials.html" class="nav-item">
+        <i class="fas fa-star"></i><span>Specials</span>
+      </a>
+      <a href="ambience.html" class="nav-item">
+        <i class="fas fa-camera"></i><span>Ambience</span>
+      </a>
+      <a href="story.html" class="nav-item active">
+        <i class="fas fa-book"></i><span>Our Story</span>
+      </a>
+    </div>
+  </nav>
+
+
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2024 The Leela. All rights reserved.</p>
+        <a href="https://wa.me/918377861214" target="_blank" class="visuplate">Visuplate by G&amp;H</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
